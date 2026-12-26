@@ -26,7 +26,12 @@
     <label for ="taskname">Task Name</label>
     <input type="text" id="taskname" name="taskname" required><br>
     <label for="category">Category</label>
-    <input type="text" id="category" name="category" required><br>
+    <select id="category" name="category">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Home">Home</option>
+        <option value="School">School</option>
+    </select><br>
     <label for="deadline">Deadline</label>
     <input type="date" id="deadline" name="deadline" required><br>
     <label for="status">Status</label>
@@ -43,21 +48,21 @@
 
 <section id="filters">
 <h2>Filters</h2>
-<label for=""></label>
-<select id="" name="">
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
+<label for="filterbystatus">Filter By Status</label>
+<select id="filterbystatus" name="filterbystatus">
+    <option value="All">All</option>
+    <option value="notstartedyet">Not Started Yet</option>
+    <option value="inprogress">In Progress</option>
+    <option value="completed">Completed</option>
+    <option value="overdue">Overdue</option>
 </select><br>
-<label for=""></label>
-<select id="" name="">
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
-    <option value=""></option>
+<label for="filterbycategory">Filter By Category</label>
+<select id="filterbycategory" name="filterbycategory">
+    <option value="All">All</option>
+    <option value="Work">Work</option>
+    <option value="Personal">Personal</option>
+    <option value="Home">Home</option>
+    <option value="School">School</option>
 </select><br>    
 </section>
 
