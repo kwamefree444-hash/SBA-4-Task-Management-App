@@ -23,15 +23,20 @@
 <section id="add-task">
     <h2>Add Task</h2>
     <form>
-    <label for></label>
-    <input type><br>
-    <label for></label>
-    <input type><br>
-    <label for></label>
-    <input type><br>
-    <label for></label>
-    <select></select><br>
-    <button></button>
+    <label for ="taskname">Task Name</label>
+    <input type="text" id="taskname" name="taskname" required><br>
+    <label for="category">Category</label>
+    <input type="text" id="category" name="category" required><br>
+    <label for="deadline">Deadline</label>
+    <input type="date" id="deadline" name="deadline" required><br>
+    <label for="status">Status</label>
+    <select id="status" name="status" >
+        <option value="notstartedyet">Not Started Yet</option>
+        <option value="inprogress">In Progress</option>
+        <option value="completed">Completed</option>
+        <option value="overdue">Overdue</option>
+    </select><br>
+    <button type="submit">Add Task!</button>
     </form>
 </section>
 
