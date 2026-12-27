@@ -68,3 +68,15 @@ table {
     width: auto;
     border-collapse: separate;
 }
+
+th {
+    border-bottom: #D4AF65 5px solid;
+    padding: 5px;
+    text-align: center;
+}
+
+td {
+border-bottom: #D4AF65 5px solid;
+    padding: 5px;
+    text-align: center;
+}
