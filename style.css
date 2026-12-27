@@ -49,3 +49,13 @@ select {
     box-sizing: border-box;
     border-width: 2px;
 }
+
+button {
+    background-color: #D4AF65;
+    color: #F3EBDD;
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    cursor: pointer;
+}
