@@ -1,3 +1,4 @@
-const form = document.querySelector("form")
-const tasklist = document.getElementById("task-items")
+const form = document.querySelector("form");
+const taskList = document.getElementById("task-items");
 
+let tasks =  [];
