@@ -18,7 +18,7 @@ main {
 }
 
 section {
-   background-color: #D4AF65; 
+   background-color: #343434; 
    padding: 15px;
    margin-bottom: 15px;
    border-radius: 5px;
@@ -30,3 +30,22 @@ label {
     margin-bottom: 5px;
 }
 
+input {
+    width: auto;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-color: #D4AF65;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border-width: 2px;
+}
+
+select {
+    width: auto;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-color: #D4AF65;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border-width: 2px;
+}
