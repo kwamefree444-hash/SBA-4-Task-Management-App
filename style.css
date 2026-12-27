@@ -4,3 +4,10 @@ body {
     color:#F3EBDD;
     margin: 40px;
 }
+
+header {
+    background-color:#123B32;
+    color: #F3EBDD;
+   text-align: center;
+   padding: 10px;
+}
