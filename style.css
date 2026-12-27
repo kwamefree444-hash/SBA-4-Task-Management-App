@@ -67,7 +67,7 @@ button:hover {
 }
 
 table {
-    width: auto;
+    width: 100%;
     border-collapse: separate;
 }
 
