@@ -1,5 +1,7 @@
 const form = document.querySelector("form");
 const taskList = document.getElementById("task-items");
+const statusFilter = document.getElementById("filterbystatus");
+const categoryFilter = document.getElementById("filterbycategory");
 
 let tasks =  [];
 
@@ -19,14 +21,29 @@ form.addEventListener("submit", function (event) {
     console.log(task);
 });
 
+statusFilter.addEventListener("change", renderTasks);
+categoryFilter.addEventListener("change", renderTasks);
+
  function renderTasks() {
     taskList.innerHTML = "";
+     const today = new Date().toLocaleDateString("en-CA");
 
     tasks.forEach(function (task) {
-        const today = new Date().toLocaleDateString("en-CA");
         if (task.deadline < today && task.status !== "completed") {
          task.status = "overdue"; 
-        } 
+        }
+        }); 
+
+        const visibleTasks = tasks.filter(function (task) {
+            const statusMatches = statusFilter.value === "All" || task.status === statusFilter.value;
+            const categoryMatches = categoryFilter.value === "All" || task.category === categoryFilter.value;
+
+            return statusMatches && categoryMatches;
+        });
+
+     visibleTasks.forEach(function (task) {
+      
+
         const row = document.createElement("tr");
         const nameCell = document.createElement("td");
         nameCell.textContent = task.name;
