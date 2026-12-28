@@ -34,7 +34,14 @@ form.addEventListener("submit", function (event) {
         deadlineCell.textContent = task.deadline;
         row.appendChild(deadlineCell);
         const statusCell = document.createElement("td");
-        statusCell.textContent = task.status;
+        const statusSelect = document.createElement("select");
+        statusSelect.innerHTML = document.getElementById("status").innerHTML;
+        statusSelect.value = task.status;
+        statusSelect.addEventListener("change", function () {
+            task.status = statusSelect.value;
+            renderTasks();
+        });
+        statusCell.appendChild(statusSelect);
         row.appendChild(statusCell);
         taskList.appendChild(row);
 
