@@ -9,9 +9,9 @@ form.addEventListener("submit", function (event) {
     
     const task = {
         name: document.getElementById("taskname").value,
-    category: document.getElementById("category").value,
-    deadline: document.getElementById("deadline").value,
-    status: document.getElementById("status").value,
+        category: document.getElementById("category").value,
+        deadline: document.getElementById("deadline").value,
+        status: document.getElementById("status").value,
     };
     tasks.push(task);
     renderTasks();
@@ -27,6 +27,15 @@ form.addEventListener("submit", function (event) {
         const nameCell = document.createElement("td");
         nameCell.textContent = task.name;
         row.appendChild(nameCell);
+        const categoryCell = document.createElement("td");
+        categoryCell.textContent = task.category;
+        row.appendChild(categoryCell);
+        const deadlineCell = document.createElement("td");
+        deadlineCell.textContent = task.deadline;
+        row.appendChild(deadlineCell);
+        const statusCell = document.createElement("td");
+        statusCell.textContent = task.status;
+        row.appendChild(statusCell);
         taskList.appendChild(row);
 
     });
