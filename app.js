@@ -23,6 +23,10 @@ form.addEventListener("submit", function (event) {
     taskList.innerHTML = "";
 
     tasks.forEach(function (task) {
+        const today = new Date().toLocaleDateString("en-CA");
+        if (task.deadline < today && task.status !== "completed") {
+         task.status = "overdue"; 
+        } 
         const row = document.createElement("tr");
         const nameCell = document.createElement("td");
         nameCell.textContent = task.name;
