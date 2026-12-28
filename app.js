@@ -15,6 +15,19 @@ form.addEventListener("submit", function (event) {
     };
     tasks.push(task);
     renderTasks();
+    form.reset();
     console.log(task);
 });
 
+ function renderTasks() {
+    taskList.innerHTML = "";
+
+    tasks.forEach(function (task) {
+        const row = document.createElement("tr");
+        const nameCell = document.createElement("td");
+        nameCell.textContent = task.name;
+        row.appendChild(nameCell);
+        taskList.appendChild(row);
+
+    });
+ }
