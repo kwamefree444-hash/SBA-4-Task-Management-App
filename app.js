@@ -3,7 +3,7 @@ const taskList = document.getElementById("task-items");
 const statusFilter = document.getElementById("filterbystatus");
 const categoryFilter = document.getElementById("filterbycategory");
 
-let tasks =  [];
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 form.addEventListener("submit", function (event) {
     event.preventDefault()
@@ -33,6 +33,8 @@ categoryFilter.addEventListener("change", renderTasks);
          task.status = "overdue"; 
         }
         }); 
+
+     localStorage.setItem("tasks", JSON.stringify(tasks));
 
         const visibleTasks = tasks.filter(function (task) {
             const statusMatches = statusFilter.value === "All" || task.status === statusFilter.value;
@@ -68,3 +70,5 @@ categoryFilter.addEventListener("change", renderTasks);
 
     });
  }
+
+renderTasks();
